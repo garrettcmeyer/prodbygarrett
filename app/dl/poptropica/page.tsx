@@ -3,6 +3,7 @@ import { FaDownload } from 'react-icons/fa';
 
 const FILE_URL = '/downloads/poptropica.mp3';
 const FILE_NAME = 'Poptropica - prodbygarrett.mp3';
+const TIKTOK_VIDEO_ID = '7718684188647361823';
 
 // Unlisted page: not linked from the nav, and search engines are told to skip it.
 export const metadata: Metadata = {
@@ -16,14 +17,22 @@ export default function PoptropicaDownloadPage() {
     <div className="pt-16 min-h-screen bg-gray-100">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         <div className="max-w-xl mx-auto">
-          <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4 text-center">
+          <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-10 text-center">
             Poptropica
           </h1>
-          <p className="text-lg text-gray-600 mb-10 text-center">
-            The audio from the TikTok, produced by Garrett Meyer
-          </p>
 
           <div className="bg-white rounded-lg shadow-lg p-8 sm:p-10 space-y-8">
+            <div className="mx-auto w-full max-w-[325px] aspect-[9/16] overflow-hidden rounded-lg bg-black">
+              <iframe
+                src={`https://www.tiktok.com/player/v1/${TIKTOK_VIDEO_ID}?music_info=1&description=1`}
+                title="Poptropica TikTok"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+                loading="lazy"
+                className="h-full w-full border-0"
+              />
+            </div>
+
             <audio controls preload="metadata" src={FILE_URL} className="w-full">
               Your browser does not support audio playback.
             </audio>
