@@ -1,0 +1,345 @@
+/*
+ * The list of releases on /producer and /music.
+ *
+ * Each release is a row on the same columns as the archive grid on /designer
+ * (see components/designer/archive.module.css), cut in half so that text has
+ * something to sit on: the row has twice as many columns as the archive does
+ * at the same width, and the cover takes two of them. A cover is therefore
+ * exactly as wide as an archive tile, from 840 px up. The breakpoints mirror
+ * the archive's.
+ */
+
+.list {
+  --gap: 6px;
+  --pad: 12px;
+  --n: 6;
+
+  /* Lets the titles size themselves from this element's width (cqw units). */
+  container-type: inline-size;
+  max-width: 1760px;
+  margin: 0 auto;
+  padding: 0 var(--pad);
+  list-style: none;
+}
+
+.release {
+  display: grid;
+  grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+  column-gap: var(--gap);
+  row-gap: 14px;
+  padding-block: 12px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.release:last-child {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.cover {
+  position: relative;
+  grid-column: 1 / span 2;
+  grid-row: 1;
+  align-self: start;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background-color: var(--tone, #f5f5f5);
+}
+
+/* A hairline, so a pale cover keeps its edge against the white page. */
+.cover::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.07);
+  pointer-events: none;
+}
+
+.text {
+  grid-column: 3 / -1;
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+  padding-left: 8px;
+}
+
+.players {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.title {
+  color: #0a0a0a;
+  font-size: clamp(1.25rem, 0.95rem + 1.45cqw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.artist {
+  margin-top: 5px;
+  color: #737373;
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.credits {
+  max-width: 40ch;
+  color: #0a0a0a;
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 16px;
+  margin-top: 6px;
+  color: #737373;
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+/*
+ * Where a release can be heard in full: Spotify's mark and Apple Music's, in
+ * the green and pink they had on the page before this one. Each link is
+ * larger to the touch than its mark is drawn, which the negative margin hides
+ * from the layout.
+ */
+.listen {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.listen a {
+  display: inline-flex;
+  margin: -8px;
+  padding: 8px;
+  transition: color 150ms ease;
+}
+
+.listen svg {
+  width: 20px;
+  height: 20px;
+}
+
+@media (min-width: 640px) {
+  .listen svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.spotify {
+  color: #22c55e;
+}
+
+.spotify:hover {
+  color: #16a34a;
+}
+
+.appleMusic {
+  color: #ec4899;
+}
+
+.appleMusic:hover {
+  color: #db2777;
+}
+
+.listen a:focus-visible {
+  outline: 2px solid #0a0a0a;
+  outline-offset: -4px;
+}
+
+/* ------------------------------------------------------------------------ */
+/* A preview                                                                 */
+/* ------------------------------------------------------------------------ */
+
+.trackTitle {
+  margin-bottom: 6px;
+  color: #0a0a0a;
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.strip {
+  --h: 40px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toggle {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: var(--h);
+  height: var(--h);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: #0a0a0a;
+  color: #fafafa;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 150ms ease;
+}
+
+.toggle:hover {
+  background: #404040;
+}
+
+.toggle:focus-visible,
+.wave:focus-visible {
+  outline: 2px solid #0a0a0a;
+  outline-offset: 2px;
+}
+
+.wave {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: var(--h);
+  /* Lets the number of bars follow this element's own width. */
+  container-type: inline-size;
+  cursor: pointer;
+  /* A finger still scrolls the page; a sideways drag moves through the cut. */
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.sparse,
+.dense {
+  position: absolute;
+  inset: 0;
+}
+
+/* A narrow strip gets half as many bars, so each one stays a bar. */
+.dense {
+  display: none;
+}
+
+@container (min-width: 520px) {
+  .sparse {
+    display: none;
+  }
+  .dense {
+    display: block;
+  }
+}
+
+.bars {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: #d4d4d4;
+}
+
+/* The same bars in black, shown up to the point playback has reached. */
+.played {
+  fill: #0a0a0a;
+  clip-path: inset(0 calc((1 - var(--played, 0)) * 100%) 0 0);
+}
+
+.clock {
+  flex: none;
+  min-width: 4ch;
+  color: #737373;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  text-align: right;
+}
+
+.failed {
+  margin-top: 6px;
+  color: #b91c1c;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+/* ------------------------------------------------------------------------ */
+/* Wider screens                                                             */
+/* ------------------------------------------------------------------------ */
+
+/* The preview moves up beside the cover, under the text. */
+@media (min-width: 560px) {
+  .cover {
+    grid-row: 1 / span 2;
+  }
+  .text {
+    padding-left: 12px;
+  }
+  .players {
+    grid-column: 3 / -1;
+    align-self: end;
+    padding-left: 12px;
+  }
+}
+
+/* Cover, text and preview side by side. */
+@media (min-width: 840px) {
+  .list {
+    --gap: 8px;
+    --pad: 20px;
+    --n: 8;
+  }
+  .release {
+    padding-block: 14px;
+  }
+  .cover {
+    grid-row: 1;
+  }
+  .text {
+    grid-column: 3 / span 3;
+    padding-left: 14px;
+  }
+  .players {
+    grid-column: 6 / -1;
+    grid-row: 1;
+    align-self: center;
+    gap: 16px;
+  }
+  .strip {
+    --h: 44px;
+  }
+}
+
+@media (min-width: 1100px) {
+  .list {
+    --n: 10;
+  }
+  .text {
+    padding-left: 18px;
+  }
+  .strip {
+    --h: 44px;
+  }
+}
+
+@media (min-width: 1360px) {
+  .list {
+    --n: 12;
+  }
+  .text {
+    grid-column: 3 / span 4;
+    padding-left: 24px;
+  }
+  .players {
+    grid-column: 7 / -1;
+  }
+  .strip {
+    --h: 48px;
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "releases": [
+    {
+      "id": "sound-of-your-voice",
+      "title": "Sound of Your Voice",
+      "artist": "Joey Denatale",
+      "credits": "Produced, Recorded, Mix/Mastered",
+      "released": "2026-02-08",
+      "spotify": "https://open.spotify.com/track/2EqVPOMCnqL2BhroMwemQW?si=cb78139e51964326",
+      "appleMusic": "https://music.apple.com/us/album/sound-of-your-voice-feat-garrett-meyer/1873468236?i=1873468237",
+      "cover": { "src": "/music/sound-of-your-voice/cover-4dca3019.jpg", "tone": "#76695e", "source": "soundofyourvoice.png" },
+      "tracks": [
+        { "id": "sound-of-your-voice", "title": "Sound of your voice", "preview": "/music/sound-of-your-voice/sound-of-your-voice-d6312c31.m4a", "duration": 30.5, "wave": "8db3907aa6a6d6b495ae7ee8b3a3918bb09387a7c1aa8e8487a1938da494b1888b846d97876f898dffb2988ea397778a80dabca49999d4ddc2cdb4d6b2d7cad3ccc6e4c3cdc1837477a7907f99a7c0b3ad7b9ab48f96a6ccebbea0abbad4937570d3d8a597a9967f90c1a3c5a8948ea297837f6bbdfeaf96b1b8909fbfa4e8b6837a70aaa3a68f9ee3c5b8babcb8bad1bbdbd9ae828591859398a0d1c1bba7a3b7a3c5badcdeafb2b3c9beae9b91d4c9aba7afc5a69db7a6b88289a3b1d0caad9cefca80a4aabd9f", "master": "soundofyourvoice.wav", "length": 171.55, "start": 70, "end": 100 },
+        { "id": "left-side", "title": "Left side", "preview": "/music/sound-of-your-voice/left-side-550ca7df.m4a", "duration": 41, "wave": "758e656d4d776c5c8d5a636f662561897993945f469093737ce3e4f6ffc59ae6bddbe5f9c89797c6b9cbc9c29fbe86adb2d8a1aea7d9cfcedaaf9eba92b3aad0aeaecfc3917dcba583ad93ae92c6b79149b9e0f0f6e1d5c7d5c0d5d9cca98fcad0acd3c5a9c2bea7a6d8beb19bdbe9d6d6c9ba8ae6b7d5eab9b4c1acbc7faeb9986fc199b1a6987f613e9e829d9b6e6e9871b6c7a96ca799ba87a8c08272a57fb0b6ce8fb9aed3b0b2d3c2a6be83b1c1aa98a292dcb2b6d3c3a8c49fcda6e3c09286c0aa9bafb89e", "master": "leftside.wav", "length": 167.69, "start": 29.5, "end": 70 }
+      ]
+    },
+    {
+      "id": "tomorrows-today",
+      "title": "Tomorrow's Today",
+      "artist": "Keegan Boustead",
+      "credits": "Co-Wrote, Produced, Recorded, Mix/Mastered",
+      "released": "2025-07-04",
+      "spotify": "https://open.spotify.com/track/5q3LESAzbwlCkJ68F8IDUz?si=5a940703382d465c",
+      "appleMusic": "https://music.apple.com/us/album/tomorrows-today/1823437811?i=1823437812",
+      "cover": { "src": "/music/tomorrows-today/cover-7294cb0b.jpg", "tone": "#213131", "source": "TmrwToday.png" },
+      "tracks": [
+        { "id": "tomorrows-today", "title": "Tomorrow's Today", "preview": "/music/tomorrows-today/tomorrows-today-0dd71c13.m4a", "duration": 21.5, "wave": "67776e7e763a5b756b787943a88785774551888be3743864786f672a304c63759b62a19471dab9b4cea6cafbc4ccc099cca59cb8bfc5d1c1cfcda1c49f9bb0af93daaa8f9392bfc79bc4bea4a9b393de9dc0c897abc399e7bfb3d7c1a7d3b4adbbb2b2beaecbbdb1d5a2a7b0a3cad69b938b87b28281d7b5c0ab91bfd7b8db95898ca197ecc1c2e6d6f7ffcabcbabbc4c6b4dfd0e1dbafb0cdc8e8b190a0a094c28daed5bbacb199d7b697d1b5b8ddb1dbf0adc4ad9ab98a83939f958c87a4b37d9d5f5f656c65b9", "master": "TmrwToday.wav", "length": 223.2, "start": 113, "end": 134 }
+      ]
+    },
+    {
+      "id": "care",
+      "title": "Care",
+      "artist": "Sarah Good",
+      "credits": "Recorded, Mix/Mastered",
+      "released": "2025-06-26",
+      "spotify": "https://open.spotify.com/track/7KjKVekScH29QQHymF4Hhs?si=ec29b2fb34994935",
+      "appleMusic": "https://music.apple.com/us/song/care/1822975845",
+      "featured": true,
+      "cover": { "src": "/music/care/cover-e01b2eed.jpg", "tone": "#e6e3e3", "source": "care.jpg" },
+      "tracks": [
+        { "id": "care", "title": "Care", "preview": "/music/care/care-f52177c5.m4a", "duration": 28.5, "wave": "8d908f8889888a9bbba5d290a99d9fdcd4caa3afdecaf3e4e0d5d7f4a9b0f2eef4d4ded0a0faf3eacadde8d2eacbd0d3bad7d2f4e0dcd8c2d8c5c6dfb9c5bfdceccadfc0c6a6c7c28ff4cddcc9c1e2c7deeedeeadadce8cfefdaf4d7bff4ddf5ece0e9eec3b7bcecd1d2b8babcb0dab9b38f8bae97d7ceb1b18dafaf9fe3b3cb9fc5bba7d7d2bab0aecfbbd4f9e2f3e4fbd2a4efd6e5ead0dbb6eefff0efdbe0e1cfdfd4dfbfbee1c4f8dcd8c0ace4b4c2d7c1cfa6d0dabde9b1d3c4b3e6a3d7c3d3d1c6d1c3e7f8", "master": "care.wav", "length": 270.72, "start": 82, "end": 110 }
+      ]
+    },
+    {
+      "id": "banky",
+      "title": "Banky",
+      "artist": "nollie",
+      "credits": "Co-Wrote, Produced, Recorded, Mix/Mastered",
+      "released": "2025-06-20",
+      "spotify": "https://open.spotify.com/track/68Xm4i0DJaS5IoVK4I4Cnl?si=9f6e1933b4ee4404",
+      "appleMusic": "https://music.apple.com/us/album/banky-single/1821442870",
+      "featured": true,
+      "cover": { "src": "/music/banky/cover-5b0ff497.jpg", "tone": "#556e73", "source": "banky.png" },
+      "tracks": [
+        { "id": "banky", "title": "Banky", "preview": "/music/banky/banky-f4a966d1.m4a", "duration": 20.5, "wave": "1e6b9e8e8f8b8a8b85beffddcdfbe8ae9f93d0c9b5d8c77f8acbe7a7ab9d8378809fbcb0b5a3847d6fe0d0b4bcd4bea090b6d79d9bcfd49593cfda88917e749494b5ad8d7dbdd3a599d9e4a8a9dccf9893b494746c6473c195673faca66d46adb69da47769949e9177dcc7a7a8d9a1999cafb199716862b467524fc9927146b375a590be848e958e82dbd9cafffa9c9888c3e1b1bbefa2aa8bd1b6aa9b9c6a9cb6d6bfa98c9a8c94a4e49e8b74e0c4c4a3e5dabce1e097a6cad394b59b71567586b8899d9de0a4a5", "master": "banky.wav", "length": 277.55, "start": 110, "end": 130 }
+      ]
+    },
+    {
+      "id": "summer-fling",
+      "title": "Summer Fling",
+      "artist": "Keegan Boustead",
+      "credits": "Co-Wrote, Produced, Recorded, Mix/Mastered",
+      "released": "2025-04-18",
+      "spotify": "https://open.spotify.com/track/1EcEZfOunjTeTPMagqkmZz?si=2a6887de68094e0b",
+      "appleMusic": "https://music.apple.com/us/album/least-of-your-worries/1787794697?i=1787794698",
+      "featured": true,
+      "cover": { "src": "/music/summer-fling/cover-f5f5366a.jpg", "tone": "#7b7566", "source": "SummerFlingCover.png" },
+      "tracks": [
+        { "id": "summer-fling", "title": "Summer Fling", "preview": "/music/summer-fling/summer-fling-e12216d4.m4a", "duration": 31.5, "wave": "3743755a7e909983c5a76b7d88c16d6a936fa1ac59575c8fc0baaba88693cd974f645f885e978e64a7967a63648f9e7c969b657e74464e504579385c594c774e50474886a87cc1cdb7b48d7f937a9ca760797481a681949ba4a8a6aa9a9593dad5beb783c69c82d2daffe4b0a8b5c6bca474a19fc6c7ada3c6d7f6c5a0cbadcbc1e7bf9ac1cc88afbd94c7bdb493958bd59bafdbe8ffc4c9bed9cfc36498bb8ad6a29ab3a891a26eb7bc9ec89ebc96b0c1b3abbea196d5d4a0ccd7d2bf83c4e2eed9d4cddbebd49d", "master": "SummerFling.wav", "length": 266.96, "start": 54, "end": 85 }
+      ]
+    },
+    {
+      "id": "least-of-your-worries",
+      "title": "Least of Your Worries",
+      "artist": "Chloe Hansen",
+      "credits": "Co-Wrote, Produced, Recorded, Mix/Mastered",
+      "released": "2024-12-30",
+      "spotify": "https://open.spotify.com/track/3zysxe6yisvNt958HZDJPe?si=2e80732e18ec4c36",
+      "appleMusic": "https://music.apple.com/us/album/least-of-your-worries/1787794697?i=1787794698",
+      "cover": { "src": "/music/least-of-your-worries/cover-59a9aebd.jpg", "tone": "#6a6a6d", "source": "least_art.jpg" },
+      "tracks": [
+        { "id": "least-of-your-worries", "title": "Least of Your Worries", "preview": "/music/least-of-your-worries/least-of-your-worries-a807eba0.m4a", "duration": 21.5, "wave": "90cab1907d5efff0dbcdbeb6adbeb9a9a595886f8e5d5e629ab3aea07e6f6aa7bbbcc4bacec6b29c7a80e2e5e8e0bba79f9d8c7b726569768d88887d70635b5a5958565e5345383044466355545296e5ccbca7a28baaddbfb38d755f6864545a73b1a7a5adbfbdadbdc5decbddc1b7b78c6ca8eee8e4d0aa838b928990999483807763625893989a99978774706454454a525156464854e36f5458535049545a94bcc2b19cba895889c7cfab858ca36e67a19d784174897e5de080f699817e6e4f3c5757483d3639", "master": "LeastFinal.wav", "length": 210.73, "start": 54, "end": 75 }
+      ]
+    },
+    {
+      "id": "again",
+      "title": "Again",
+      "artist": "Garrett Meyer, Chloe Hansen, Keegan Boustead",
+      "credits": "Fully Wrote, Produced, Mixed",
+      "released": "2024-12-13",
+      "spotify": "https://open.spotify.com/track/3zysxe6yisvNt958HZDJPe?si=2e80732e18ec4c36",
+      "appleMusic": "https://music.apple.com/us/album/again-feat-chloe-hansen-keegan-boustead/1783987779?i=1783987781",
+      "cover": { "src": "/music/again/cover-4774417d.jpg", "tone": "#5f6880", "source": "againcoverart.jpg" },
+      "tracks": [
+        { "id": "again", "title": "Again", "preview": "/music/again/again-ff5ee71e.m4a", "duration": 36.5, "wave": "69617870be917991639c6f876b62746f726585839e7a60949f96988aaa687a5b68a3829483a6b09e705fc37c91a940937fbeaa89e3a1b7c0bfb0a8ded6e3ffc6b8c6d0b0b69da1d5ab9fa7bac887abafcfe7acc59cc6aac2aa969793b1a4c3d092a37eb9eebfb4b6e9bfa5b284bcb29899aaba946b619ca3939973a492c5dd9be093c0a998ae99877db3daaf9eaad7bea1be9acbb9aca2a1e1bcb2a1b8caa2a7b0c5c1b3c2a99e9ba7bab2d5a398b0b7e8c5b8b8d1b0829a86c2bbbdcca8c3958d8bbccc9766607d", "master": "MY_NAME_AGAIN.MASTER.02.wav", "length": 222.61, "start": 54, "end": 90 }
+      ]
+    },
+    {
+      "id": "flip-the-script",
+      "title": "Flip the Script",
+      "artist": "Chloe Hansen",
+      "credits": "Produced and played all instruments, Co-Wrote, Mixed, Cover Art",
+      "released": "2024-08-23",
+      "spotify": "https://open.spotify.com/track/2QDDLUzeu1fcQcMflKi5Eh?si=83ca67c1f9ff4cc3",
+      "appleMusic": "https://music.apple.com/us/album/flip-the-script/1761283657?i=1761283658",
+      "featured": true,
+      "cover": { "src": "/music/flip-the-script/cover-07a22ce2.jpg", "tone": "#4c85bb", "source": "flipthescript.png" },
+      "tracks": [
+        { "id": "flip-the-script", "title": "Flip the Script", "preview": "/music/flip-the-script/flip-the-script-e93f01f6.m4a", "duration": 75.5, "wave": "8d96978ece94ae897fad809c8f8ec88a9c9083db8b9a99ced288a27f8bd09a988eead2839f8faca4dfcabab39184898db57fb4ba88b797a3ac97eaa5b3bfd5e2958a9886e0c7e5d2b7df92aa8978b1ccb4a1a0caacd6b6b4d9bc96959ea97f8c9ab4e6f1ccb5bfe29edabdc7cab7957c807264655c987a7a755fa67e8b908eb981858366a078898a9bf1b2ab9ab4d5848f91b8df9ca5a28ed8a2aa9d84c3999f90badea1b3a3a3a8859c96d8c08ca6a0d5a2a8b18cfc9d9babb1d89d93a5a9ff9691a292c59cddd5", "master": "Flip_the_Script.Master.wav", "length": 186.05, "start": 30, "end": 105 }
+      ]
+    },
+    {
+      "id": "attached",
+      "title": "Attached",
+      "artist": "GoodMerit, Chloe Hansen",
+      "credits": "Fully Wrote, Produced, Mixed, Mastered",
+      "released": "2023-09-15",
+      "spotify": "https://open.spotify.com/track/772g96xpW1U3ZgYwgxGSJJ?si=f05165adec8c44e4",
+      "appleMusic": "https://music.apple.com/us/album/attached-feat-chloe-hansen/1707646382?i=1707646383",
+      "cover": { "src": "/music/attached/cover-36948647.jpg", "tone": "#21242b", "source": "attachedart.jpg" },
+      "tracks": [
+        { "id": "attached", "title": "Attached", "preview": "/music/attached/attached-a09a8393.m4a", "duration": 60.5, "wave": "1d251c1912120d1e2f2f17183429211c1d22272d281a1214130e0e332321181a23243d6447d67ecd4142cb77c33d3dd6b0d88b71e389d08a59e0a0cb4887c5acaa3e84d6bdba528bc9ada9413d3248434b55473748213d43506247495d433430bcb8d58055c466cb4a4cc36ad3564bd16dcb4e53c880f6a685c48ded7a75d2a7ff8a8eca85fe977bd697e67d74d1b1e76368db91fa886adc99f3a27a60443a3a435176624c5d66443532445c6d6b5f6c614d40343e6f586a585b6a41312f2d10164a6483e1bdb088", "master": "attached.wav", "length": 191.25, "start": 0, "end": 60 }
+      ]
+    },
+    {
+      "id": "green-chalk",
+      "title": "Green Chalk",
+      "artist": "GoodMerit",
+      "credits": "Co-Wrote, Mixed, Mastered",
+      "released": "2021-01-15",
+      "spotify": "https://open.spotify.com/track/1BTPGWRnRvyNWvfjSVIkGK?si=5d0ac9009dfd4623",
+      "appleMusic": "https://music.apple.com/us/album/green-chalk/1548225140?i=1548225142",
+      "cover": { "src": "/music/green-chalk/cover-ffeb2b6b.jpg", "tone": "#0d402e", "source": "greenchalk.png" },
+      "tracks": [
+        { "id": "green-chalk", "title": "Green Chalk", "preview": "/music/green-chalk/green-chalk-ea9197b1.m4a", "duration": 30.5, "wave": "0b0946a45a56414b43487962595f20107136345d556357917358713b277b41918f5943257e836076422d7b388d8950544c755a3a5e2c1d908a6f58cf5737766b59652a15666ec97fe25d488799687374296b835fa9e7392f788d5f6b6e3a207f34ab7d2c516c6dcf61540946ada29df7bd83679993aa7e4e4f8bc1dde19c73779e93b27e352da3a382c6fa9280ab9dba8c574996b193847e804e89b2ff872111a997998a9aa283a791b29456466e8c7c627a876b9781aea6432484b0a371b0ccb1c4b7b2b3856961", "master": "greenchalk.wav", "length": 134, "start": 15, "end": 45 }
+      ]
+    }
+  ]
+}

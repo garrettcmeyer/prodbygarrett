@@ -1,0 +1,204 @@
+{
+  "projects": [
+    {
+      "id": "santacruz-christmas",
+      "slug": "santacruz-christmas",
+      "order": 3,
+      "title": "Santa Cruz Christmas Campaign",
+      "category": "freelance",
+      "client": "Santa Cruz Medicinals",
+      "discipline": "Campaign design",
+      "capabilities": ["campaigns"],
+      "year": 2025,
+      "cover": { "type": "image", "src": "/designs/santacruz/SCPChristmas-Draft-3_01.jpg" },
+      "description": "Holiday marketing campaign for Santa Cruz Medicinals featuring a multi-image Instagram carousel. Designed to capture the festive spirit with clean, modern aesthetics.",
+      "pieces": [
+        { "id": "scm-christmas-01", "type": "image", "src": "/designs/santacruz/SCPChristmas-Draft-3_01.jpg", "title": "Christmas List title card", "width": 1080, "height": 1080, "tone": "#d4e5ec" },
+        { "id": "scm-christmas-02", "type": "image", "src": "/designs/santacruz/SCPChristmas-Draft-3_02.jpg", "title": "Whey Protein", "width": 1080, "height": 1080, "tone": "#d4e5ec" },
+        { "id": "scm-christmas-03", "type": "image", "src": "/designs/santacruz/SCPChristmas-Draft-3_03.jpg", "title": "Nootropic Caps", "width": 1080, "height": 1080, "tone": "#d4e5ec" },
+        { "id": "scm-christmas-04", "type": "image", "src": "/designs/santacruz/SCPChristmas-Draft-3_04.jpg", "title": "Electrolytes", "width": 1080, "height": 1080, "tone": "#d4e5ec" },
+        { "id": "scm-christmas-05", "type": "image", "src": "/designs/santacruz/SCPChristmas-Draft-3_05.jpg", "title": "Creatine Powder", "width": 1080, "height": 1080, "tone": "#d4e5ec" },
+        { "id": "scm-christmas-06", "type": "image", "src": "/designs/santacruz/SCPChristmas-Draft-3_06.jpg", "title": "Tallow Lip Balm", "width": 1080, "height": 1080, "tone": "#d4e5ec" },
+        { "id": "scm-christmas-07", "type": "image", "src": "/designs/santacruz/SCPChristmas-Draft-3_07.jpg", "title": "Sleep Caps", "width": 1080, "height": 1080, "tone": "#d4e5ec" }
+      ],
+      "role": "Designer, Creative Director",
+      "tools": ["Adobe Photoshop", "Adobe Illustrator"]
+    },
+    {
+      "id": "linkedin-rebrand-ad",
+      "slug": "linkedin-rebrand-ad",
+      "order": 1,
+      "title": "LinkedIn Ads",
+      "category": "liatrio",
+      "client": "Liatrio",
+      "discipline": "Motion",
+      "capabilities": ["campaigns", "motion"],
+      "year": 2026,
+      "cover": { "type": "video", "src": "/designs/liatrio/Flower Tag Line Final.mp4", "poster": "/designs/liatrio/Flower Tag Line Cover.png" },
+      "description": "Various video ads I designed for a tech consulting firm.",
+      "pieces": [
+        { "id": "rebrand-ad", "type": "video", "src": "/designs/liatrio/Flower Tag Line Final.mp4", "poster": "/designs/liatrio/Flower Tag Line Cover.png", "preview": "/designs/liatrio/previews/rebrand-ad.mp4", "previewStart": 9.75, "hasAudio": true, "title": "LinkedIn ad creative, Liatrio AI-first rebrand", "width": 1080, "height": 1080, "tone": "#22251a" },
+        { "id": "linkedin-rebrand-ad-rocketship", "type": "video", "src": "/designs/liatrio/rocketship.mp4", "poster": "/designs/liatrio/rocketship-poster.jpg", "preview": "/designs/liatrio/rocketship-preview.mp4", "hasAudio": true, "title": "Service Offering Rocketship Ad", "width": 768, "height": 960, "tone": "#1a1b23" }
+      ],
+      "role": "Video Editor, Creative Director",
+      "tools": ["After Effects"]
+    },
+    {
+      "id": "slot-machine-animation",
+      "slug": "slot-machine-animation",
+      "order": 4,
+      "title": "LinkedIn Slot Machine",
+      "category": "liatrio",
+      "client": "Liatrio",
+      "discipline": "Motion",
+      "capabilities": ["motion", "campaigns"],
+      "year": 2025,
+      "cover": { "type": "video", "src": "/designs/liatrio/LinkedIn Gif.mp4", "poster": "/designs/liatrio/Slot Machine Cover.png" },
+      "description": "Slot machine animation designed for Liatrio's LinkedIn platform. Engaging animation to represent a trip to a conference in Vegas.",
+      "pieces": [
+        { "id": "slot-machine", "type": "video", "src": "/designs/liatrio/LinkedIn Gif.mp4", "poster": "/designs/liatrio/Slot Machine Cover.png", "preview": "/designs/liatrio/previews/slot-machine.mp4", "title": "Slot machine animation for a Las Vegas conference trip", "width": 1920, "height": 1920, "tone": "#ffffff" }
+      ],
+      "role": "Video Designer",
+      "tools": ["After Effects"]
+    },
+    {
+      "id": "linkedin-graphics",
+      "slug": "linkedin-graphics",
+      "order": 2,
+      "title": "LinkedIn Graphics",
+      "category": "liatrio",
+      "client": "Liatrio",
+      "discipline": "Social design",
+      "capabilities": ["campaigns"],
+      "year": 2026,
+      "cover": { "type": "image", "src": "/designs/liatrio/Temporal Replay.png" },
+      "description": "A collection of graphic design concepts for Liatrio's LinkedIn platform. Includes AI-themed graphics, batch designs, culture-focused visuals, and event promotional materials.",
+      "pieces": [
+        { "id": "temporal-replay", "type": "image", "src": "/designs/liatrio/Temporal Replay.png", "title": "Temporal Replay Conference, San Francisco", "width": 1080, "height": 1080, "tone": "#e4dcef" },
+        { "id": "batches", "type": "image", "src": "/designs/liatrio/Batches.png", "title": "Batches", "width": 1200, "height": 1200, "tone": "#1e1e1e" },
+        { "id": "culture-design", "type": "image", "src": "/designs/liatrio/CultureDesign.png", "title": "Culture Design", "width": 1200, "height": 1200, "tone": "#23271c" },
+        { "id": "valentines", "type": "image", "src": "/designs/liatrio/Valentines.png", "title": "Valentine's Day, Not Afraid to Commit", "width": 1200, "height": 1200, "tone": "#f5f4f0" },
+        { "id": "womens-day", "type": "image", "src": "/designs/liatrio/Womens Day.png", "title": "International Women's Day 2026", "width": 1500, "height": 1080, "tone": "#d6dcef" }
+      ],
+      "role": "Graphic Designer",
+      "tools": ["Canva"]
+    },
+    {
+      "id": "music-covers",
+      "slug": "music-covers",
+      "order": 5,
+      "title": "Music Covers",
+      "category": "freelance",
+      "client": "Independent artists",
+      "discipline": "Cover art",
+      "capabilities": ["covers"],
+      "year": 2025,
+      "cover": { "type": "image", "src": "/designs/covers/cover 1.png" },
+      "description": "A collection of music artwork I have fully designed. Includes single covers for artists I have produced.",
+      "pieces": [
+        { "id": "cover-1", "type": "image", "src": "/designs/covers/cover 1.png", "title": "Single cover, coastline at sunset", "width": 3000, "height": 3000, "tone": "#9f988b" },
+        { "id": "cover-3", "type": "image", "src": "/designs/covers/cover 3.png", "title": "Single cover, pines in snow", "width": 3000, "height": 3000, "tone": "#6d6d70" },
+        { "id": "cover-2", "type": "image", "src": "/designs/covers/cover 2.png", "title": "Single cover, torn-paper collage", "width": 3000, "height": 3000, "tone": "#838171" },
+        { "id": "cover-5", "type": "image", "src": "/designs/covers/cover 5.png", "title": "Single cover, birds at dusk", "width": 3000, "height": 3000, "tone": "#5287bc" },
+        { "id": "cover-6", "type": "image", "src": "/designs/covers/cover 6.png", "title": "Single cover, power lines at dusk", "width": 2882, "height": 3000, "tone": "#5a657e" }
+      ],
+      "role": "Graphic Designer",
+      "tools": ["Adobe Photoshop", "Adobe Illustrator"]
+    },
+    {
+      "id": "linkedin-banners",
+      "slug": "linkedin-banners",
+      "order": 6,
+      "title": "LinkedIn Banners",
+      "category": "liatrio",
+      "client": "Liatrio",
+      "discipline": "Brand identity",
+      "capabilities": ["branding"],
+      "year": 2026,
+      "cover": { "type": "image", "src": "/designs/liatrio/LinkedIn Banners/New.png" },
+      "description": "LinkedIn banners for Liatrio's rebrand. Two taglines, each in a light and a dark version.",
+      "pieces": [
+        { "id": "banner-business-light", "type": "image", "src": "/designs/liatrio/LinkedIn Banners/5.png", "title": "Building Better Businesses Through Technology, light", "width": 1584, "height": 396, "tone": "#e9ece8", "focus": "right center" },
+        { "id": "banner-legacy-dark", "type": "image", "src": "/designs/liatrio/LinkedIn Banners/New.png", "title": "From Legacy to Legendary, dark", "width": 1584, "height": 396, "tone": "#080910", "mat": "#e9e9e6", "focus": "right center" }
+      ],
+      "role": "Graphic Designer"
+    },
+    {
+      "id": "client-facing-infographics",
+      "slug": "client-facing-infographics",
+      "order": 7,
+      "title": "Client Facing Infographics",
+      "category": "liatrio",
+      "client": "Liatrio",
+      "discipline": "Information design",
+      "capabilities": ["branding"],
+      "year": 2026,
+      "cover": { "type": "image", "src": "/designs/liatrio/Boeing Hourglass.png" },
+      "description": "Client-facing infographics created for Boeing engagements, translating complex delivery models into clear visual frameworks.",
+      "pieces": [
+        { "id": "boeing-hourglass", "type": "image", "src": "/designs/liatrio/Boeing Hourglass.png", "title": "Boeing Hourglass", "width": 1024, "height": 1024, "tone": "#123a8c" },
+        { "id": "boeing-pyramid", "type": "image", "src": "/designs/liatrio/Boeing Liatrio Pyramid 2.0.png", "title": "Boeing Liatrio Pyramid 2.0", "width": 1123, "height": 794, "tone": "#1a3f7d" }
+      ],
+      "role": "Graphic Designer",
+      "tools": ["Adobe Illustrator", "Adobe Photoshop"]
+    },
+    {
+      "id": "business-cards",
+      "slug": "business-cards",
+      "order": 8,
+      "title": "Business Cards",
+      "category": "liatrio",
+      "client": "Liatrio",
+      "discipline": "Brand identity",
+      "capabilities": ["branding"],
+      "year": 2026,
+      "cover": { "type": "image", "src": "/designs/liatrio/Buisness Cards/2.png", "fit": "contain" },
+      "description": "Business card concepts for Liatrio, including front and back explorations.",
+      "pieces": [
+        { "id": "card-contact-dark", "type": "image", "src": "/designs/liatrio/Buisness Cards/2.png", "title": "Business card", "width": 1050, "height": 600, "tone": "#1a1f23", "mat": "#17191a" },
+        { "id": "card-front-2", "type": "image", "src": "/designs/liatrio/Buisness Cards/Front idea 2.png", "title": "Front idea 2", "width": 1050, "height": 600, "tone": "#1a1f23", "mat": "#e9e9e6" }
+      ],
+      "role": "Graphic Designer",
+      "tools": ["Adobe Illustrator", "Adobe Photoshop"]
+    },
+    {
+      "id": "blog-visuals",
+      "slug": "blog-visuals",
+      "order": 9,
+      "title": "Blog Visuals",
+      "client": "Liatrio",
+      "discipline": "Website Assets",
+      "capabilities": ["branding"],
+      "year": 2026,
+      "cover": { "type": "image", "src": "/designs/liatrio/blog-visuals/ai-gateway-infographic-2.gif" },
+      "description": "Pieces I did for a tech consulting firm's blog. Created to compliment various posts from enigneers about technology.",
+      "pieces": [
+        { "id": "blog-visuals-ai-gateway-infographic-2", "type": "image", "src": "/designs/liatrio/blog-visuals/ai-gateway-infographic-2.gif", "title": "AI Gateway Infographic 2", "width": 1920, "height": 1080, "tone": "#e7ecee" },
+        { "id": "blog-visuals-ai-gateway-infographic", "type": "image", "src": "/designs/liatrio/blog-visuals/ai-gateway-infographic.gif", "title": "AI Gateway Infographic", "width": 1920, "height": 1080, "tone": "#ecf0f4" }
+      ]
+    }
+  ],
+  "archive": [
+    { "id": "linkedin-rebrand-ad-rocketship", "shape": "large" },
+    { "id": "slot-machine" },
+    { "id": "boeing-hourglass" },
+    { "id": "cover-3" },
+    { "id": "rebrand-ad" },
+    { "id": "womens-day", "shape": "landscape" },
+    { "id": "cover-1", "shape": "large" },
+    { "id": "cover-6" },
+    { "id": "valentines" },
+    { "id": "blog-visuals-ai-gateway-infographic", "shape": "strip" },
+    { "id": "banner-legacy-dark", "shape": "wide" },
+    { "id": "cover-2" },
+    { "id": "card-front-2" },
+    { "id": "card-contact-dark", "shape": "wide" },
+    { "id": "cover-5" },
+    { "id": "culture-design" },
+    { "id": "boeing-pyramid", "shape": "landscape" },
+    { "id": "temporal-replay" },
+    { "id": "batches" },
+    { "id": "banner-business-light", "shape": "banner" },
+    { "id": "blog-visuals-ai-gateway-infographic-2", "shape": "landscape" }
+  ]
+}

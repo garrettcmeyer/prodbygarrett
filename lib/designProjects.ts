@@ -1,193 +1,160 @@
+import raw from './designData.json';
+import type { ArchiveEntry } from './designArchive';
+import { checkDesignData, type DesignData } from './designSchema';
+
+/**
+ * The design work shown on /designer.
+ *
+ * The work itself (every project, every piece, and the order of the archive)
+ * is in designData.json. The edit page at /designer/edit writes that file when
+ * the site runs on this computer; it can also be edited by hand. This module
+ * gives the data its types and the views of it the page needs.
+ */
+
 export type ProjectCategory = 'freelance' | 'liatrio' | 'campus';
-export type MediaType = 'photos' | 'videos';
 
-export interface ImageBlock {
-  type: 'image';
-  src: string;
-  alt: string;
-  caption?: string;
-}
-
-export interface VideoBlock {
-  type: 'video';
-  src: string;
-  poster?: string;
-  caption?: string;
-}
-
-export interface CarouselSlide {
-  src: string;
-  alt: string;
-}
-
-export interface CarouselBlock {
-  type: 'carousel';
-  slides: CarouselSlide[];
-  caption?: string;
-}
-
-export type MediaBlock = ImageBlock | VideoBlock | CarouselBlock;
+/**
+ * What a piece of work demonstrates. These drive the archive filters on
+ * /designer, so they describe capability rather than file type.
+ */
+export type Capability = 'branding' | 'campaigns' | 'motion' | 'covers';
 
 export interface Cover {
   type: 'image' | 'video';
   src: string;
   poster?: string;
+  fit?: 'cover' | 'contain';
 }
+
+interface PieceBase {
+  /** Unique across the whole portfolio. Used in the archive sequence. */
+  id: string;
+  /** Short name of the piece. Also used as its alt text. */
+  title: string;
+  /** Intrinsic pixel size of the file. */
+  width: number;
+  height: number;
+  /** A colour from the piece, shown while it loads. */
+  tone: string;
+  /** Set when a piece shows something different from its project. */
+  capabilities?: Capability[];
+  discipline?: string;
+  /**
+   * Show the whole piece on a mat of this colour instead of cropping it to
+   * fill its tile. For work that reads as an object, such as a business card.
+   */
+  mat?: string;
+  /** CSS object-position used when the piece is cropped to fill a tile. */
+  focus?: string;
+}
+
+export interface ImagePiece extends PieceBase {
+  type: 'image';
+  src: string;
+}
+
+export interface VideoPiece extends PieceBase {
+  type: 'video';
+  /** Full-quality file, played in the project view. */
+  src: string;
+  poster: string;
+  /** Small muted loop for archive tiles. Falls back to `src`. */
+  preview?: string;
+  /**
+   * Seconds into the loop at which an archive tile starts playing. For a piece
+   * whose opening moments say little at thumbnail size. The loop still runs
+   * through the whole file.
+   */
+  previewStart?: number;
+  hasAudio?: boolean;
+}
+
+export type DesignPiece = ImagePiece | VideoPiece;
 
 export interface DesignProject {
   id: string;
-  slug: string;
-  order?: number; 
+  /** The same as `id` in every project so far. Nothing reads it. */
+  slug?: string;
+  /** Breaks ties when related work is ranked: lower comes first. */
+  order?: number;
   title: string;
-  category: ProjectCategory;
-  mediaType: MediaType;
+  /** Left over from the old page. Nothing reads it. */
+  category?: ProjectCategory;
+  /** Who the work was for, as shown on tile labels. */
+  client: string;
+  /** The kind of work, as shown on tile labels. */
+  discipline: string;
+  capabilities: Capability[];
   year?: number;
   cover: Cover;
   description: string;
-  media: MediaBlock[];
+  /** The individual pieces, in the order the project presents them. */
+  pieces: DesignPiece[];
   role?: string;
   tools?: string[];
 }
 
-export const designProjects: DesignProject[] = [
-  {
-    id: 'santacruz-christmas',
-    slug: 'santacruz-christmas',
-    order: 3,
-    title: 'Santa Cruz Christmas Campaign',
-    category: 'freelance',
-    mediaType: 'photos',
-    year: 2025,
-    cover: {
-      type: 'image',
-      src: '/designs/santacruz/SCPChristmas-Draft-3_01.jpg'
-    },
-    description: 'Holiday marketing campaign for Santa Cruz Medicinals featuring a multi-image Instagram carousel. Designed to capture the festive spirit with clean, modern aesthetics.',
-    media: [
-      {
-        type: 'carousel',
-        slides: [
-          { src: '/designs/santacruz/SCPChristmas-Draft-3_01.jpg', alt: 'Santa Cruz Christmas - Slide 1' },
-          { src: '/designs/santacruz/SCPChristmas-Draft-3_02.jpg', alt: 'Santa Cruz Christmas - Slide 2' },
-          { src: '/designs/santacruz/SCPChristmas-Draft-3_03.jpg', alt: 'Santa Cruz Christmas - Slide 3' },
-          { src: '/designs/santacruz/SCPChristmas-Draft-3_04.jpg', alt: 'Santa Cruz Christmas - Slide 4' },
-          { src: '/designs/santacruz/SCPChristmas-Draft-3_05.jpg', alt: 'Santa Cruz Christmas - Slide 5' },
-          { src: '/designs/santacruz/SCPChristmas-Draft-3_06.jpg', alt: 'Santa Cruz Christmas - Slide 6' },
-          { src: '/designs/santacruz/SCPChristmas-Draft-3_07.jpg', alt: 'Santa Cruz Christmas - Slide 7' },
-        ],
-        caption: 'Instagram carousel campaign for holiday marketing'
-      }
-    ],
-    role: 'Designer, Creative Director',
-    tools: ['Adobe Photoshop', 'Adobe Illustrator']
-  },
-  {
-    id: 'linkedin-rebrand-ad',
-    slug: 'linkedin-rebrand-ad',
-    order: 1,
-    title: 'LinkedIn Rebrand Ad Campaign',
-    category: 'liatrio',
-    mediaType: 'videos',
-    year: 2026,
-    cover: {
-      type: 'video',
-      src: '/designs/liatrio/Flower Tag Line Final.mp4',
-      poster: '/designs/liatrio/Flower Tag Line Cover.png'
-    },
-    description: 'Video ad creative for Liatrio\'s LinkedIn rebrand campaign, positioning the company as an AI-first enablement consultancy. Fully conceptualized and edited the video from scratch. The campaign achieved a CTR above B2B benchmarks at roughly half the typical LinkedIn CPC.',
-    media: [
-      {
-        type: 'video',
-        src: '/designs/liatrio/Flower Tag Line Final.mp4',
-        caption: 'LinkedIn ad creative — Liatrio AI-first rebrand'
-      }
-    ],
-    role: 'Video Editor, Creative Director',
-    tools: ['After Effects']
-  },
-  {
-    id: 'slot-machine-animation',
-    slug: 'slot-machine-animation',
-    order: 4,
-    title: 'LinkedIn Slot Machine',
-    category: 'liatrio',
-    mediaType: 'videos',
-    year: 2025,
-    cover: {
-      type: 'video',
-      src: '/designs/liatrio/LinkedIn Gif.mp4',
-      poster: '/designs/liatrio/Slot Machine Cover.png'
-    },
-    description: 'Slot machine animation designed for Liatrio\'s LinkedIn platform. Engaging animation to represent a trip to a conference in Vegas.',
-    media: [
-      {
-        type: 'video',
-        src: '/designs/liatrio/LinkedIn Gif.mp4',
-        caption: 'Social media animation optimized for LinkedIn'
-      }
-    ],
-    role: 'Video Designer',
-    tools: ['After Effects']
-  },
-  {
-    id: 'linkedin-graphics',
-    order: 2,
-    slug: 'linkedin-graphics',
-    title: 'LinkedIn Graphics',
-    category: 'liatrio',
-    mediaType: 'photos',
-    year: 2026,
-    cover: {
-      type: 'image',
-      src: '/designs/liatrio/Temporal Replay.png'
-    },
-    description: 'A collection of graphic design concepts for Liatrio\'s LinkedIn platform. Includes AI-themed graphics, batch designs, culture-focused visuals, and event promotional materials.',
-    media: [
-      {
-        type: 'carousel',
-        slides: [
-          { src: '/designs/liatrio/Temporal Replay.png', alt: 'Temporal Replay Conference - San Francisco' },
-          { src: '/designs/liatrio/AI blooms.png', alt: 'AI Blooms' },
-          { src: '/designs/liatrio/Batches.png', alt: 'Batches' },
-          { src: '/designs/liatrio/CultureDesign.png', alt: 'Culture Design' },
-          { src: '/designs/liatrio/Valentines.png', alt: 'Valentines Day - Not Afraid to Commit' },
-          { src: '/designs/liatrio/Womens Day.png', alt: 'International Womens Day 2026' }
-        ],
-        caption: 'LinkedIn graphics for Liatrio'
-      }
-    ],
-    role: 'Graphic Designer',
-    tools: ['Canva']
-  },
-  {
-    id: 'music-covers',
-    order: 5,
-    slug: 'music-covers',
+// JSON carries no types, so the file is checked here instead. This runs when
+// a page is rendered on the server, which includes the build: data that could
+// not be shown stops the build rather than reaching the site.
+const data = raw as unknown as DesignData;
 
-    title: 'Music Covers',
-    category: 'freelance',
-    mediaType: 'photos',
-    year: 2025,
-    cover: {
-      type: 'image',
-      src: '/designs/covers/cover 1.png'
-    },
-    description: 'A collection of music artwork I have fully designed. Includes single covers for artists I have produced.',
-    media: [
-      {
-        type: 'carousel',
-        slides: [
-          { src: '/designs/covers/cover 1.png', alt: 'Cover 1' },
-          { src: '/designs/covers/cover 3.png', alt: 'Cover 3' },
-          { src: '/designs/covers/cover 2.png', alt: 'Cover 2' },
-          { src: '/designs/covers/cover 4.png', alt: 'Cover 4' },
-          { src: '/designs/covers/cover 5.png', alt: 'Cover 5' },
-          { src: '/designs/covers/cover 6.png', alt: 'Cover 6' },
-        ],
-        caption: 'Single covers for artists'
-      }
-    ],
-    role: 'Graphic Designer',
-    tools: ['Adobe Photoshop', 'Adobe Illustrator']
+if (typeof window === 'undefined') {
+  const problems = checkDesignData(data);
+  if (problems.length > 0) {
+    throw new Error(`lib/designData.json cannot be shown:\n- ${problems.join('\n- ')}`);
   }
-];
+}
+
+export const designProjects: DesignProject[] = data.projects;
+
+/**
+ * The archive in reading order, with the tile shape of each piece. A piece
+ * missing from this list is added to the end as a square, so new work shows up
+ * even before anyone has placed it.
+ */
+export const archiveSequence: ArchiveEntry[] = data.archive;
+
+// ---------------------------------------------------------------------------
+// Derived views of the data
+// ---------------------------------------------------------------------------
+
+/** A piece together with everything a tile or the project view needs to label it. */
+export interface PortfolioPiece {
+  piece: DesignPiece;
+  project: DesignProject;
+  /** Position within its project, from 0. */
+  index: number;
+  client: string;
+  discipline: string;
+  capabilities: Capability[];
+}
+
+export const portfolioPieces: PortfolioPiece[] = designProjects.flatMap((project) =>
+  project.pieces.map((piece, index) => ({
+    piece,
+    project,
+    index,
+    client: project.client,
+    discipline: piece.discipline ?? project.discipline,
+    capabilities: piece.capabilities ?? project.capabilities,
+  }))
+);
+
+const piecesById = new Map(portfolioPieces.map((entry) => [entry.piece.id, entry]));
+
+export function getPortfolioPiece(id: string): PortfolioPiece | undefined {
+  return piecesById.get(id);
+}
+
+export function getDesignProject(id: string): DesignProject | undefined {
+  return designProjects.find((project) => project.id === id);
+}
+
+/** Earliest and latest project year, for the "Selected work" label. */
+export const portfolioYears: { from: number; to: number } = (() => {
+  const years = designProjects
+    .map((project) => project.year)
+    .filter((year): year is number => typeof year === 'number');
+  return { from: Math.min(...years), to: Math.max(...years) };
+})();
